@@ -1,5 +1,5 @@
 // Garde le jeu utilisable hors ligne. Version et liste remplies par outils/construire.js.
-const CACHE = 'couvee-11af77e9eee5';
+const CACHE = 'couvee-4719d6b1d5d7';
 const FICHIERS = ["./","apple-touch-icon.png","confidentialite.html","icone-192.png","icone-512.png","icone-masque-512.png","manifest.webmanifest"];
 const ACCUEIL = new URL('./', self.location).href;
 
